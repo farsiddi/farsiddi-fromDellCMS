@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.cms.CourseServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.362 s <<< FAILURE! - in com.cms.CourseServiceImplTest
+test127AddCourse  Time elapsed: 1.338 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.cms.service.SequenceGeneratorService.generateSequence()" because "this.sequenceGeneratorService" is null
+	at com.cms.CourseServiceImplTest.test127AddCourse(CourseServiceImplTest.java:57)
+

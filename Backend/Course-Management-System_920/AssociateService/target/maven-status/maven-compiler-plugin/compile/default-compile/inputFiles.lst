@@ -1,0 +1,13 @@
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\controller\AssociateController.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\exception\CustomizedResponseEntityExceptionHandler.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\exception\ExceptionResponse.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\service\IAssociateService.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\AssociateServiceApplication.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\proxy\AuthenticationAuthorizationProxy.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\service\AssociateServiceImpl.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\repository\AssociateRepository.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\exception\AssociateInvalidException.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\aspect\LoggingAspect.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\service\SequenceGeneratorService.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\model\DatabaseSequence.java
+E:\My-Workspace\Course-Management-System_920\AssociateService\src\main\java\com\cms\model\Associate.java

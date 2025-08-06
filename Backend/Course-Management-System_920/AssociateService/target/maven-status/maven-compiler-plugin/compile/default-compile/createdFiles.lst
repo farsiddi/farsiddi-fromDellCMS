@@ -1,0 +1,13 @@
+com\cms\service\AssociateServiceImpl.class
+com\cms\model\DatabaseSequence.class
+com\cms\exception\AssociateInvalidException.class
+com\cms\exception\ExceptionResponse.class
+com\cms\model\Associate.class
+com\cms\service\SequenceGeneratorService.class
+com\cms\controller\AssociateController.class
+com\cms\proxy\AuthenticationAuthorizationProxy.class
+com\cms\aspect\LoggingAspect.class
+com\cms\repository\AssociateRepository.class
+com\cms\AssociateServiceApplication.class
+com\cms\exception\CustomizedResponseEntityExceptionHandler.class
+com\cms\service\IAssociateService.class
